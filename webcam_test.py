@@ -2,6 +2,8 @@ import cv2
 
 cap = cv2.VideoCapture(0)
 
+# new
+
 print("System Started.")
 print("Press 's' to simulate scanning.")
 print("Press 'q' to quit.")
